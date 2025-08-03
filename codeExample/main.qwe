@@ -1,0 +1,68 @@
+print("Hello world from qwertyLang!!!!!!");
+
+$a = int 132;
+$a1 = int 0xa2;
+$a2 = int 0xA2;
+$b = char 'a';
+$c = float 1.2;
+$d = float 112;
+$str = string "qwe";
+// $chr = string "a"
+
+print("a = $a, b = $b, c = $c, d = $d, str = $str");
+print("hiii");
+
+if ($a > int 132) {
+    print("$a bigger than 132");
+} else if ($a == int 132) {
+    print("$a equal 132");
+} else {
+    print("$a smaller than 132");
+}
+
+$a = $a - int 21;
+
+
+if ($a > int 132) {
+    print("$a bigger than 132");
+} else if ($a == int 132) {
+    print("$a equal 132");
+} else {
+    print("$a smaller than 132");
+}
+
+$x=int 1;if($x==int 2){print("hello");}else{print("is a bad code");}
+
+// comment
+# comment
+<qweSingle> comment
+/* 
+comment 
+*/
+<!--
+ comment
+  -->
+{- com
+men
+t -}
+<qwe> 
+1
+ comment 
+2
+<rty>
+
+$ss = string "qwerty";
+$sss = string "Lang";
+
+$ssss = $ss + $sss;
+
+print("$ssss");
+
+<qwe>
+// loop example
+// will be added
+
+for ((($i = int 1) $i > int -3) $i -= int 1) {
+    print("$i iteration");
+}
+<rty>
